@@ -10,7 +10,7 @@ if (app.Environment.IsDevelopment()){
 
 app.UseHttpsRedirection();
 
-var letters = new[] {"AAAAA", "BBBBB", "CCCCC"};
+var letters = new[] {"AA", "BB", "CCCCC"};
 
 app.MapGet("/", () => {
     var forecast = Enumerable.Range(1, 3).Select(index =>
