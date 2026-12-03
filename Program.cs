@@ -1,41 +1,43 @@
 var builder = WebApplication.CreateBuilder(args);
-
-// Add services to the container.
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
-
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
-{
+if (app.Environment.IsDevelopment()){
     app.MapOpenApi();
 }
 
 app.UseHttpsRedirection();
 
-var summaries = new[]
-{
-    "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U"
-};
+var letters = new[] {"AAAAA", "BBBBB", "CCCCC"};
 
-app.MapGet("/", () =>
-{
-    var forecast =  Enumerable.Range(1, 5).Select(index =>
-        new WeatherForecast
-        (
-            DateOnly.FromDateTime(DateTime.Now.AddDays(index)),
-            Random.Shared.Next(-20, 55),
-            summaries[Random.Shared.Next(summaries.Length)]
-        ))
-        .ToArray();
+app.MapGet("/", () => {
+    var forecast = Enumerable.Range(1, 3).Select(index =>
+        new WeatherForecast(
+            DateOnly.FromDateTime(DateTime.Now.AddDays(0)),
+            Random.Shared.Next(-10, 10), 
+            letters[Random.Shared.Next(letters.Length)],
+            'x'
+        )
+    ).ToArray();
     return forecast;
-})
-.WithName("GetWeatherForecast");
+});
 
 app.Run();
 
-record WeatherForecast(DateOnly Date, int TemperatureC, string? Summary)
-{
+record WeatherForecast(DateOnly Date, int TemperatureC, string? Summary, object x){
     public int TemperatureF => 32 + (int)(TemperatureC / 0.5556);
 }
+
+
+/*
+App Service + Azure SQL Database
+
+
+Mi propuesta es avanzar así:
+1. CI/CD: comprender y modificar nuestro workflow YAML.
+2. Configuración: aprender variables de entorno y secretos.
+3. Base de datos: conectar nuestra API a Azure SQL.
+4. Observabilidad: logs, métricas y Application Insights.
+5. Docker: empaquetar la API en un contenedor.
+6. Arquitectura: separar la API en servicios y estudiar comunicación entre ellos.
+*/

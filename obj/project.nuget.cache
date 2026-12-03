@@ -1,11 +1,36 @@
 {
   "version": 2,
-  "dgSpecHash": "/cWH2UY/wHQ=",
+  "dgSpecHash": "vFErqL8h+MU=",
   "success": true,
   "projectFilePath": "E:\\Csharp\\sapp\\sapp.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\alexey\\.nuget\\packages\\azure.core\\1.65.0\\azure.core.1.65.0.nupkg.sha512",
     "C:\\Users\\alexey\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.15\\microsoft.aspnetcore.openapi.10.0.15.nupkg.sha512",
-    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512"
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\10.0.10\\microsoft.bcl.asyncinterfaces.10.0.10.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.15\\microsoft.bcl.cryptography.10.0.15.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.data.sqlclient\\8.0.0\\microsoft.data.sqlclient.8.0.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.data.sqlclient.extensions.abstractions\\8.0.0\\microsoft.data.sqlclient.extensions.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.data.sqlclient.extensions.azure\\8.0.0\\microsoft.data.sqlclient.extensions.azure.8.0.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.data.sqlclient.internal.logging\\8.0.0\\microsoft.data.sqlclient.internal.logging.8.0.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.data.sqlclient.sni.runtime\\8.0.0\\microsoft.data.sqlclient.sni.runtime.8.0.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.identity.client\\4.92.0\\microsoft.identity.client.4.92.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.identity.client.broker\\4.92.0\\microsoft.identity.client.broker.4.92.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.identity.client.extensions.msal\\4.92.0\\microsoft.identity.client.extensions.msal.4.92.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.identity.client.nativeinterop\\0.20.7\\microsoft.identity.client.nativeinterop.0.20.7.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.23.0\\microsoft.identitymodel.abstractions.8.23.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.23.0\\microsoft.identitymodel.jsonwebtokens.8.23.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.identitymodel.logging\\8.23.0\\microsoft.identitymodel.logging.8.23.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.identitymodel.protocols\\8.23.0\\microsoft.identitymodel.protocols.8.23.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.identitymodel.protocols.openidconnect\\8.23.0\\microsoft.identitymodel.protocols.openidconnect.8.23.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.23.0\\microsoft.identitymodel.tokens.8.23.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.sqlserver.server\\1.0.0\\microsoft.sqlserver.server.1.0.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\system.clientmodel\\1.17.0\\system.clientmodel.1.17.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\system.configuration.configurationmanager\\10.0.15\\system.configuration.configurationmanager.10.0.15.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.23.0\\system.identitymodel.tokens.jwt.8.23.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\system.memory.data\\10.0.10\\system.memory.data.10.0.10.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\system.security.cryptography.pkcs\\10.0.15\\system.security.cryptography.pkcs.10.0.15.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\system.security.cryptography.protecteddata\\10.0.15\\system.security.cryptography.protecteddata.10.0.15.nupkg.sha512"
   ],
   "logs": []
 }
