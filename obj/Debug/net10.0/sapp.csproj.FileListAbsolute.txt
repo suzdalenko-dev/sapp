@@ -31,3 +31,4 @@ E:\Csharp\sapp\obj\Debug\net10.0\refint\sapp.dll
 E:\Csharp\sapp\obj\Debug\net10.0\sapp.pdb
 E:\Csharp\sapp\obj\Debug\net10.0\sapp.genruntimeconfig.cache
 E:\Csharp\sapp\obj\Debug\net10.0\ref\sapp.dll
+E:\Csharp\sapp\obj\Debug\net10.0\sapp.sourcelink.json
