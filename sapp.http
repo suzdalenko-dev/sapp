@@ -1,0 +1,6 @@
+@sapp_HostAddress = http://localhost:5155
+
+GET {{sapp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
