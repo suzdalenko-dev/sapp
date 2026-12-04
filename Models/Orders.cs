@@ -6,7 +6,15 @@ public class Orders
     public string OrderNumber { get; set; } = "";
     public DateTime OrderDate { get; set; }
     public decimal TotalAmount { get; set; }
+
+    // Clave foránea del usuario
     public int UserId { get; set; }
+
+    // Navegación hacia el usuario
+    public User User { get; set; } = null!;
+
+    // Un pedido puede tener muchas líneas
+    public ICollection<LineasPedido> LineasPedido { get; set; } = new List<LineasPedido>();
 }
 
 /*
