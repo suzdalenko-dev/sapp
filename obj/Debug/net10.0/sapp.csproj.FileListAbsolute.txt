@@ -90,3 +90,7 @@ E:\Csharp\sapp\bin\Debug\net10.0\runtimes\osx-x64\native\msalruntime.dylib
 E:\Csharp\sapp\bin\Debug\net10.0\runtimes\win-arm64\native\msalruntime_arm64.dll
 E:\Csharp\sapp\bin\Debug\net10.0\runtimes\win-x64\native\msalruntime.dll
 E:\Csharp\sapp\bin\Debug\net10.0\runtimes\win-x86\native\msalruntime_x86.dll
+E:\Csharp\sapp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+E:\Csharp\sapp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Csharp\sapp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Csharp\sapp\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll

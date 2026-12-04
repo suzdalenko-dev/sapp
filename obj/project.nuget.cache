@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "vFErqL8h+MU=",
+  "dgSpecHash": "1irtBDhYw0E=",
   "success": true,
   "projectFilePath": "E:\\Csharp\\sapp\\sapp.csproj",
   "expectedPackageFiles": [
@@ -13,6 +13,11 @@
     "C:\\Users\\alexey\\.nuget\\packages\\microsoft.data.sqlclient.extensions.azure\\8.0.0\\microsoft.data.sqlclient.extensions.azure.8.0.0.nupkg.sha512",
     "C:\\Users\\alexey\\.nuget\\packages\\microsoft.data.sqlclient.internal.logging\\8.0.0\\microsoft.data.sqlclient.internal.logging.8.0.0.nupkg.sha512",
     "C:\\Users\\alexey\\.nuget\\packages\\microsoft.data.sqlclient.sni.runtime\\8.0.0\\microsoft.data.sqlclient.sni.runtime.8.0.0.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.15\\microsoft.entityframeworkcore.10.0.15.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.15\\microsoft.entityframeworkcore.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.15\\microsoft.entityframeworkcore.analyzers.10.0.15.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\10.0.15\\microsoft.entityframeworkcore.relational.10.0.15.nupkg.sha512",
+    "C:\\Users\\alexey\\.nuget\\packages\\microsoft.entityframeworkcore.sqlserver\\10.0.15\\microsoft.entityframeworkcore.sqlserver.10.0.15.nupkg.sha512",
     "C:\\Users\\alexey\\.nuget\\packages\\microsoft.identity.client\\4.92.0\\microsoft.identity.client.4.92.0.nupkg.sha512",
     "C:\\Users\\alexey\\.nuget\\packages\\microsoft.identity.client.broker\\4.92.0\\microsoft.identity.client.broker.4.92.0.nupkg.sha512",
     "C:\\Users\\alexey\\.nuget\\packages\\microsoft.identity.client.extensions.msal\\4.92.0\\microsoft.identity.client.extensions.msal.4.92.0.nupkg.sha512",
