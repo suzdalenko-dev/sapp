@@ -1,5 +1,4 @@
 using Microsoft.Data.SqlClient;
-using sapp.Interfaces;
 using sapp.Services;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -10,7 +9,7 @@ var builder = WebApplication.CreateBuilder(args);
 var connectionString = builder.Configuration.GetConnectionString("AzureSql")
     ?? throw new InvalidOperationException("No se encuentra la conexión AzureSql.");
 
-builder.Services.AddScoped<DatabaseDiagnosticsService>(
+builder.Services.AddScoped<IDatabaseDiagnosticsService>(
     _ => new DatabaseDiagnosticsService(connectionString)
 );
 
