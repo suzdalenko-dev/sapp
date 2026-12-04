@@ -1,5 +1,8 @@
 
 
+using Microsoft.EntityFrameworkCore;
+using sapp.Data;
+
 var builder = WebApplication.CreateBuilder(args);
     builder.Services.AddControllers();
     builder.Services.AddOpenApi();
@@ -7,6 +10,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 var connectionString = builder.Configuration.GetConnectionString("AzureSql")
     ?? throw new InvalidOperationException("No se encuentra la conexión AzureSql.");
+builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlServer(connectionString));
 
 var app = builder.Build();  
     app.MapControllers();
