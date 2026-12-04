@@ -1,8 +1,21 @@
 using Microsoft.Data.SqlClient;
+using sapp.Interfaces;
+using sapp.Services;
 
 var builder = WebApplication.CreateBuilder(args);
     builder.Services.AddControllers();
     builder.Services.AddOpenApi();
+
+
+var connectionString = builder.Configuration.GetConnectionString("AzureSql")
+    ?? throw new InvalidOperationException("No se encuentra la conexión AzureSql.");
+
+builder.Services.AddScoped<IDatabaseDiagnosticsService>(serviceProvider => new DatabaseDiagnosticsService(
+        connectionString,
+        serviceProvider.GetRequiredService<ILogger<DatabaseDiagnosticsService>>()
+    )
+);
+
 
 var app = builder.Build();  
     app.MapControllers();
@@ -26,7 +39,6 @@ app.MapGet("/", () => {
     ).ToArray();
     return forecast;
 });
-
 
 
 app.Run();
