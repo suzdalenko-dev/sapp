@@ -22,3 +22,9 @@ ORDER BY TABLE_SCHEMA, TABLE_NAME
 
 SELECT * FROM dbo.Users
 ;
+
+
+-- CREATE USER [sapps] FROM EXTERNAL PROVIDER;
+
+ALTER ROLE db_datareader ADD MEMBER [sapps];
+ALTER ROLE db_datawriter ADD MEMBER [sapps];
