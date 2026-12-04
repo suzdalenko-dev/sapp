@@ -1,8 +1,11 @@
 using Microsoft.Data.SqlClient;
 
 var builder = WebApplication.CreateBuilder(args);
-builder.Services.AddOpenApi();
-var app = builder.Build();
+    builder.Services.AddControllers();
+    builder.Services.AddOpenApi();
+
+var app = builder.Build();  
+    app.MapControllers();
 
 if (app.Environment.IsDevelopment()){
     app.MapOpenApi();
@@ -22,38 +25,6 @@ app.MapGet("/", () => {
         )
     ).ToArray();
     return forecast;
-});
-
-
-// Comprobar conexión con Azure SQL
-app.MapGet("/db-test", async (IConfiguration configuration) =>
-{
-    try
-    {
-        var connectionString = configuration.GetConnectionString("AzureSql");
-        if (string.IsNullOrEmpty(connectionString))
-        {
-            return Results.Problem("No se encuentra la cadena de conexión AzureSql.");
-        }
-
-        await using var connection = new SqlConnection(connectionString);
-        await connection.OpenAsync();
-        await using var command = new SqlCommand("SELECT DB_NAME()", connection);
-        var databaseName = await command.ExecuteScalarAsync();
-        return Results.Ok(new
-        {
-            Connected = true,
-            Database = databaseName
-        });
-    }
-    catch (Exception ex)
-    {
-        return Results.Problem(
-            title: "Error de conexión con Azure SQL",
-            detail: ex.Message,
-            statusCode: 500
-        );
-    }
 });
 
 
