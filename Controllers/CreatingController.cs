@@ -18,7 +18,7 @@ public class CreatingController : ControllerBase
     {
         try
         {
-           var user = new User{Name = "John Doe", Email = "pete@gmail.com"};
+            var user = new User { Name = "John Doe", Email = "pete@gmail.com" };
             _context.Users.Add(user);
             await _context.SaveChangesAsync();
             var users = await _context.Users.ToListAsync();
@@ -26,7 +26,11 @@ public class CreatingController : ControllerBase
         }
         catch (Exception ex)
         {
-            return StatusCode(500, $"Error al crear la entidad: {ex.Message}");
+            return StatusCode(500, new
+            {
+                Error = ex.Message,
+                InnerException = ex.InnerException?.Message
+            });
         }
     }
 }
