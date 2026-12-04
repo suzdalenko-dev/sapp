@@ -1,3 +1,4 @@
+using Microsoft.EntityFrameworkCore;
 namespace sapp.Models;
 
 public class OrdersLine
@@ -8,6 +9,8 @@ public class OrdersLine
     public string? Descripcion { get; set; }
 
     public int Cantidad { get; set; }
+
+    [Precision(18, 2)]
     public decimal PrecioUnitario { get; set; }
 
 

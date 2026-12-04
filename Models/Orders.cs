@@ -1,3 +1,4 @@
+using Microsoft.EntityFrameworkCore;
 namespace sapp.Models;
 
 public class Orders
@@ -5,6 +6,8 @@ public class Orders
     public int Id { get; set; }
     public string OrderNumber { get; set; } = "";
     public DateTime OrderDate { get; set; }
+
+    [Precision(18, 2)]
     public decimal TotalAmount { get; set; }
 
     // Clave foránea del usuario

@@ -1,3 +1,4 @@
+using Microsoft.EntityFrameworkCore;
 namespace sapp.Models;
 
 public class VATType
@@ -6,6 +7,7 @@ public class VATType
 
     public string Nombre { get; set; } = "";
 
+    [Precision(18, 2)]
     public decimal Porcentaje { get; set; }
 
     // Un tipo de IVA puede estar asociado a muchas líneas

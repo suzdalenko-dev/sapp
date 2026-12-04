@@ -38,6 +38,7 @@ namespace sapp.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<decimal>("TotalAmount")
+                        .HasPrecision(18, 2)
                         .HasColumnType("decimal(18,2)");
 
                     b.Property<int>("UserId")
@@ -72,6 +73,7 @@ namespace sapp.Migrations
                         .HasColumnType("int");
 
                     b.Property<decimal>("PrecioUnitario")
+                        .HasPrecision(18, 2)
                         .HasColumnType("decimal(18,2)");
 
                     b.Property<int>("TipoIVAId")
@@ -120,6 +122,7 @@ namespace sapp.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<decimal>("Porcentaje")
+                        .HasPrecision(18, 2)
                         .HasColumnType("decimal(18,2)");
 
                     b.HasKey("Id");
