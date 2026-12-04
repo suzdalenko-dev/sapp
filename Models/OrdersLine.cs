@@ -21,5 +21,5 @@ public class OrdersLine
     public int TipoIVAId { get; set; }
 
     // Navegación hacia el tipo de IVA
-    public VATType VATType { get; set; } = null!;
+    public VATType TipoIVA { get; set; } = null!;
 }
