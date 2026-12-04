@@ -14,7 +14,7 @@ public class Orders
     public User User { get; set; } = null!;
 
     // Un pedido puede tener muchas líneas
-    public ICollection<LineasPedido> LineasPedido { get; set; } = new List<LineasPedido>();
+    public ICollection<OrdersLine> orderLines { get; set; } = new List<OrdersLine>();
 }
 
 /*

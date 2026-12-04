@@ -9,5 +9,5 @@ public class VATType
     public decimal Porcentaje { get; set; }
 
     // Un tipo de IVA puede estar asociado a muchas líneas
-    public ICollection<OrdersLine> LineasPedido { get; set; } = new List<OrdersLine>();
+    public ICollection<OrdersLine> orderList { get; set; } = new List<OrdersLine>();
 }
