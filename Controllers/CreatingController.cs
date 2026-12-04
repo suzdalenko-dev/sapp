@@ -21,7 +21,6 @@ public class CreatingController : ControllerBase
            var user = new User{Name = "John Doe", Email = "pete@gmail.com"};
             _context.Users.Add(user);
             await _context.SaveChangesAsync();
-            
             var users = await _context.Users.ToListAsync();
             return Ok(users);
         }
