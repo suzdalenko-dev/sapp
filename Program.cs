@@ -9,10 +9,6 @@ var builder = WebApplication.CreateBuilder(args);
 var connectionString = builder.Configuration.GetConnectionString("AzureSql")
     ?? throw new InvalidOperationException("No se encuentra la conexión AzureSql.");
 
-builder.Services.AddScoped<IDatabaseDiagnosticsService>(
-    _ => new DatabaseDiagnosticsService(connectionString)
-);
-
 var app = builder.Build();  
     app.MapControllers();
 
