@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("sapp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+740d477d88e4b1e77bc87e8dbac5eb9149d04bca")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+93b3e61b9a8a2069a45f6f3dc4b2b4d1eb480906")]
 [assembly: System.Reflection.AssemblyProductAttribute("sapp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("sapp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

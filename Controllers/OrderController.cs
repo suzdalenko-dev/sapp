@@ -133,7 +133,7 @@ public class OrderController : ControllerBase
                 order.OrderNumber,
                 order.OrderDate,
                 order.TotalAmount,
-
+                order.UserId,
                 OrderLines = order.OrderLines.Select(line => new
                 {
                     line.Id,

@@ -1,0 +1,232 @@
+Es la base del puesto. Deberías poder explicar cómo funciona una aplicación ASP.NET Core y no limitarte a escribir código.
+
+Preguntas que debes saber responder:
+1. ¿Qué diferencias hay entre .NET Framework y .NET moderno?
+2. ¿Qué es ASP.NET Core?
+3. ¿Qué diferencia hay entre una API REST y una aplicación MVC?
+4. ¿Qué es el middleware en ASP.NET Core?
+5. ¿Qué función tiene Program.cs?
+6. ¿Qué es la inyección de dependencias (DI)?
+7. ¿Qué diferencias existen entre Transient, Scoped y Singleton?
+8. ¿Qué es IServiceCollection?
+9. ¿Qué diferencia hay entre IEnumerable, ICollection e IQueryable?
+10. ¿Qué diferencia hay entre async y await?
+11. ¿Qué es Task y cuándo utilizarías Task<T>?
+12. ¿Qué diferencia hay entre una clase abstracta y una interfaz?
+13. ¿Qué son los genéricos en C#?
+14. ¿Qué diferencia hay entre record y class?
+15. ¿Cómo gestionarías excepciones en una API?
+Ejercicio práctico: crear un endpoint que consulte pedidos utilizando EF Core, devuelva DTOs y gestione posibles errores.
+
+2. Entity Framework Core y bases de datos
+
+Ya hemos trabajado bastante esta parte en sapp. Ahora necesitamos dominar los conceptos y explicar qué ocurre internamente.
+1. ¿Qué es Entity Framework Core?
+2. ¿Qué diferencia hay entre ORM y SQL?
+3. ¿Qué es DbContext?
+4. ¿Qué es DbSet<T>?
+5. ¿Qué diferencia hay entre Add, Update, Remove y FindAsync?
+6. ¿Qué hace SaveChangesAsync()?
+7. ¿Qué son las migraciones?
+8. ¿Qué diferencia hay entre relaciones uno-a-uno, uno-a-muchos y muchos-a-muchos?
+9. ¿Qué diferencia hay entre Include y ThenInclude?
+10. ¿Qué diferencia hay entre IQueryable e IEnumerable cuando trabajamos con EF Core?
+11. ¿Qué es el seguimiento de entidades (tracking)?
+12. ¿Para qué sirve AsNoTracking()?
+13. ¿Qué es una transacción?
+14. ¿Qué es un índice SQL y para qué sirve?
+15. ¿Cómo investigarías una consulta SQL lenta?
+16. ¿Qué problemas puede provocar cargar demasiadas relaciones con Include?
+Pregunta práctica que podrían plantearte:
+
+«Tenemos un sistema con millones de pedidos. Una consulta tarda varios segundos. ¿Cómo investigarías y optimizarías el problema?»
+
+Deberías hablar de SQL generado, índices, filtros, paginación, proyecciones con Select, ejecución de consultas y análisis del rendimiento.
+
+3. Azure y servicios cloud
+Este es uno de los bloques más importantes porque la oferta exige experiencia desarrollando aplicaciones en Azure.
+1. ¿Qué es Microsoft Azure?
+2. ¿Qué diferencia hay entre IaaS, PaaS y SaaS?
+3. ¿Qué diferencia hay entre una máquina virtual y Azure App Service?
+4. ¿Qué es un App Service Plan?
+5. ¿Qué es Azure SQL Database?
+6. ¿Qué diferencia hay entre un servidor SQL lógico y una base de datos SQL?
+7. ¿Cómo desplegarías una API ASP.NET Core en Azure?
+8. ¿Cómo conectarías App Service con Azure SQL?
+9. ¿Cómo gestionarías las cadenas de conexión y los secretos?
+10. ¿Qué es una identidad administrada (Managed Identity)?
+11. ¿Cómo concederías permisos a una aplicación para acceder a Azure SQL?
+12. ¿Qué es Azure Key Vault?
+13. ¿Qué es Azure Monitor?
+14. ¿Qué es Application Insights?
+15. ¿Cómo configurarías un entorno de desarrollo y otro de producción?
+16. ¿Qué son las variables de entorno?
+17. ¿Cómo investigarías un error HTTP 500 en una aplicación desplegada en Azure?
+Pregunta de arquitectura:
+«Tenemos una API ASP.NET Core y una base de datos SQL Server. ¿Cómo desplegarías ambas en Azure y cómo protegerías la comunicación entre ellas?»
+Aquí debemos saber explicar App Service, Azure SQL, Managed Identity, permisos, configuración, logs y monitorización.
+
+4. Arquitectura distribuida y microservicios
+
+Este es probablemente el bloque en el que más tenemos que avanzar.
+1. ¿Qué es una arquitectura monolítica?
+2. ¿Qué es una arquitectura distribuida?
+3. ¿Qué es un microservicio?
+4. ¿Qué diferencias existen entre una aplicación monolítica y una arquitectura de microservicios?
+5. ¿Cómo dividirías una aplicación grande en varios servicios?
+6. ¿Cada microservicio debería tener su propia base de datos?
+7. ¿Cómo se comunican dos aplicaciones ASP.NET Core?
+8. ¿Qué es una API REST?
+9. ¿Qué diferencia hay entre comunicación síncrona y asíncrona?
+10. ¿Qué es un API Gateway?
+11. ¿Qué es el descubrimiento de servicios (Service Discovery)?
+12. ¿Qué ocurre si un servicio deja de funcionar?
+13. ¿Cómo evitarías que un fallo en un servicio afectase a todos los demás?
+14. ¿Qué es la consistencia eventual?
+15. ¿Qué es un patrón Saga?
+Ejercicio práctico:
+«Tenemos una aplicación de gestión de pedidos. Queremos separar usuarios, pedidos y notificaciones en servicios independientes. ¿Cómo diseñarías la arquitectura?»
+Aquí utilizaremos nuestro proyecto para aprender a separar Orders API y AuthApi, y posteriormente incorporar otros servicios.
+
+5. Escalabilidad y resiliencia
+
+No basta con que una aplicación funcione. Debemos saber qué ocurre cuando tiene muchos usuarios, recibe muchas peticiones o falla alguna dependencia.
+1. ¿Qué significa que una aplicación sea escalable?
+2. ¿Qué diferencia hay entre escalabilidad vertical y horizontal?
+3. ¿Qué es un balanceador de carga?
+4. ¿Qué es una réplica de una aplicación?
+5. ¿Qué significa que una aplicación sea stateless?
+6. ¿Qué es el almacenamiento distribuido de sesiones?
+7. ¿Qué es un cuello de botella?
+8. ¿Qué es la tolerancia a fallos?
+9. ¿Qué es un Circuit Breaker?
+10. ¿Qué es un Retry Policy?
+11. ¿Qué es un Timeout?
+12. ¿Qué es un Health Check?
+13. ¿Qué es un mecanismo de rate limiting?
+14. ¿Cómo evitarías que una caída de la base de datos provocase un fallo generalizado?
+Pregunta práctica:
+
+«Nuestra API recibe 10.000 peticiones simultáneas. ¿Qué medidas tomarías para mantener el servicio disponible?»
+
+Deberías hablar de escalado horizontal, balanceo, optimización de consultas, caché, asincronía, límites de peticiones y resiliencia.
+6. SOLID, Clean Code y patrones de diseño
+Imprescindible
+Es importante que no te limites a memorizar las cinco letras de SOLID. Debes poder reconocer problemas en código y solucionarlos.
+1. ¿Qué significa cada principio SOLID?
+2. ¿Qué es el principio de responsabilidad única?
+3. ¿Qué es la inversión de dependencias?
+4. ¿Qué diferencia hay entre acoplamiento y cohesión?
+5. ¿Por qué no deberíamos colocar toda la lógica de negocio en un controlador?
+6. ¿Qué es Clean Code?
+7. ¿Qué es el patrón Repository?
+8. ¿Qué es el patrón Factory?
+9. ¿Qué es el patrón Strategy?
+10. ¿Qué es el patrón Singleton?
+11. ¿Qué es el patrón Decorator?
+12. ¿Qué es el patrón Dependency Injection?
+13. ¿Qué diferencia hay entre un patrón de diseño y una arquitectura?
+14. ¿Cuándo evitarías introducir una interfaz?
+Ejercicio práctico: coger nuestro CreatingController y separar la lógica de creación de pedidos en una clase de servicio, justificando por qué lo hacemos.
+7. Mensajería: RabbitMQ y Azure Service Bus
+Muy valorable
+Este bloque aparece expresamente en la oferta, por lo que merece la pena estudiarlo.
+1. ¿Qué es un sistema de mensajería?
+2. ¿Qué es un Message Broker?
+3. ¿Qué es un Producer?
+4. ¿Qué es un Consumer?
+5. ¿Qué es una Queue?
+6. ¿Qué es un Exchange en RabbitMQ?
+7. ¿Qué diferencia hay entre comunicación HTTP y mensajería?
+8. ¿Qué significa Event-Driven Architecture?
+9. ¿Qué es un evento de dominio?
+10. ¿Qué es un mensaje persistente?
+11. ¿Qué ocurre si un Consumer está apagado?
+12. ¿Qué es un ACK?
+13. ¿Qué es un mensaje duplicado?
+14. ¿Qué es la idempotencia?
+15. ¿Qué diferencia hay entre RabbitMQ y Azure Service Bus?
+16. ¿Qué es Dead Letter Queue?
+Ejercicio práctico:
+
+Cuando Orders API cree un pedido, publicará un evento OrderCreated. Un segundo servicio lo recibirá y procesará una notificación.
+8. Docker y Kubernetes
+Muy valorable
+No es el núcleo imprescindible de la oferta, pero sí aparece como conocimiento valorable.
+1. ¿Qué es Docker?
+2. ¿Qué es una imagen Docker?
+3. ¿Qué es un contenedor?
+4. ¿Qué diferencia hay entre imagen y contenedor?
+5. ¿Qué es un Dockerfile?
+6. ¿Qué es Docker Compose?
+7. ¿Qué es Kubernetes?
+8. ¿Qué es un Pod?
+9. ¿Qué es un Deployment?
+10. ¿Qué es un Service en Kubernetes?
+11. ¿Qué es un ConfigMap?
+12. ¿Qué es un Secret?
+13. ¿Qué diferencia hay entre Docker y Kubernetes?
+14. ¿Qué es AKS?
+15. ¿Cómo escalarías una aplicación desplegada en Kubernetes?
+9. DDD y Arquitectura Hexagonal
+Muy valorable
+Son conceptos de arquitectura que pueden utilizar para evaluar tu capacidad de diseñar aplicaciones grandes.
+1. ¿Qué es Domain-Driven Design?
+2. ¿Qué es un dominio?
+3. ¿Qué es una entidad?
+4. ¿Qué es un Value Object?
+5. ¿Qué es un Aggregate?
+6. ¿Qué es un Aggregate Root?
+7. ¿Qué es un Bounded Context?
+8. ¿Qué es Arquitectura Hexagonal?
+9. ¿Qué son los puertos y adaptadores?
+10. ¿Qué diferencia hay entre la capa de dominio y la infraestructura?
+11. ¿Por qué el dominio no debería depender de Entity Framework?
+12. ¿Qué ventajas ofrece separar el dominio de la infraestructura?
+10. Testing, Git y metodología ágil
+Imprescindible / valorable
+Testing:
+1. ¿Qué es una prueba unitaria?
+2. ¿Qué es una prueba de integración?
+3. ¿Qué diferencia hay entre ambas?
+4. ¿Qué es xUnit?
+5. ¿Qué es Moq?
+6. ¿Qué es un Mock?
+7. ¿Qué es el patrón Arrange, Act, Assert?
+8. ¿Qué es la cobertura de código?
+9. ¿Qué es una prueba funcional?
+Git:
+1. ¿Qué diferencia hay entre Git y GitHub?
+2. ¿Qué diferencia hay entre commit, push y pull?
+3. ¿Qué es una rama (branch)?
+4. ¿Qué es un Pull Request?
+5. ¿Qué es un Merge Conflict?
+6. ¿Qué estrategia de ramas utilizarías en un equipo?
+7. ¿Qué es CI/CD?
+8. ¿Qué función tiene GitHub Actions?
+Metodología ágil:
+1. ¿Qué es Scrum?
+2. ¿Qué es un Sprint?
+3. ¿Qué es una User Story?
+4. ¿Qué es una Daily?
+5. ¿Qué es una retrospectiva?
+6. ¿Qué diferencia hay entre Scrum y Kanban?
+
+11. Las 15 preguntas que yo priorizaría para Netkia
+Si tuviera que seleccionar las preguntas más importantes para preparar primero, serían estas:
+Nº	Pregunta
+1	¿Cómo funciona una aplicación ASP.NET Core?
+2	¿Qué es la inyección de dependencias y sus tres ciclos de vida?
+3	¿Cómo funciona Entity Framework Core?
+4	¿Cómo desplegarías una API .NET en Azure?
+5	¿Qué diferencia hay entre App Service y una máquina virtual?
+6	¿Qué es una arquitectura distribuida?
+7	¿Cómo dividirías una aplicación monolítica en microservicios?
+8	¿Cómo se comunican dos servicios .NET mediante HTTP?
+9	¿Qué diferencia hay entre comunicación síncrona y asíncrona?
+10	¿Cómo utilizarías RabbitMQ?
+11	¿Qué harías para conseguir una aplicación escalable y resiliente?
+12	¿Qué significa SOLID y cómo lo aplicas?
+13	¿Qué es DDD y qué es Arquitectura Hexagonal?
+14	¿Cómo implementarías logs, métricas y alertas en Azure?
+15	¿Cómo protegerías una aplicación desplegada en Azure?
